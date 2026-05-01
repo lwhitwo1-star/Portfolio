@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capstone Project | Larry Whitworth</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="index.html#top">Larry Whitworth</a>
+        <div class="nav-links">
+          <a href="index.html#about">About</a>
+          <a href="index.html#skills">Skills</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="capstone.html">Capstone</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero page-hero">
+      <div class="hero-inner">
+        <div>
+          <p class="eyebrow">Capstone Project</p>
+          <h1>DriveNow car rental redesign search results experience.</h1>
+          <p class="hero-copy">
+            DriveNow was a four-person capstone redesign of a car rental website with usability and visual layout
+            issues. My responsibility was the search results page, including the desktop layout, mobile layout,
+            filter controls, sort behavior, and responsive car result cards.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#problem">Start Reading</a>
+            <a class="button secondary" href="index.html#projects">Back to Projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section id="problem">
+        <div class="section-heading">
+          <h2>Problem</h2>
+          <p class="section-note">What was broken, missing, or worth improving.</p>
+        </div>
+        <div class="grid two-column">
+          <article class="card">
+            <h3>Original Experience Gap</h3>
+            <p>
+              The original car rental experience was visually busy and difficult to scan. Users needed to compare
+              cars by price, year, model, and availability, but the browsing flow did not make that comparison feel
+              organized or predictable. The search results page needed a clearer structure so users could narrow
+              choices without feeling lost.
+            </p>
+          </article>
+          <article class="card">
+            <h3>User Need</h3>
+            <p>
+              Car rental users need to quickly answer: What cars are available, how much do they cost, and how do I
+              filter the list to match what I want? My search results page focused on making those decisions easier
+              on both desktop and mobile.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>My Role</h2>
+          <p class="section-note">The part of the capstone I owned.</p>
+        </div>
+        <div class="grid two-column">
+          <article class="card">
+            <h3>Search Results Page</h3>
+            <p>
+              I designed and implemented the desktop and mobile search results page for DriveNow. My work included
+              the filter sidebar, mobile filter controls, sort dropdown, vehicle card layout, loading feedback,
+              empty-result message, and responsive behavior across screen sizes.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Team Context</h3>
+            <p>
+              DriveNow was built by a four-person capstone team redesigning a car rental website with usability and
+              visual layout issues. My page connected the browsing experience to the vehicle details and booking flow.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>Process</h2>
+          <p class="section-note">Critique, redesign decisions, and iteration.</p>
+        </div>
+        <div class="stack">
+          <article class="card">
+            <h3>1. Critiqued the Existing Flow</h3>
+            <p>
+              I started by looking at what made the existing car rental browsing experience hard to use: competing
+              visuals, unclear hierarchy, and a results area that did not guide users toward comparison. I focused
+              my redesign on reducing clutter and making the results list easier to scan.
+            </p>
+          </article>
+          <article class="card">
+            <h3>2. Designed the Desktop Layout in Figma</h3>
+            <p>
+              The desktop concept used a clear results header, a left-side filter panel, and a multi-column card grid.
+              I separated filtering from browsing so users could narrow results without interrupting the visual scan
+              of available cars.
+            </p>
+            <figure class="case-study-figure">
+              <img src="images/drivenow-figma-search-results.png" alt="Figma mockup of the DriveNow search results page" />
+              <figcaption>Figma mockup for the DriveNow search results page showing filters, sorting, and vehicle cards.</figcaption>
+            </figure>
+          </article>
+          <article class="card">
+            <h3>3. Built Desktop and Mobile Versions</h3>
+            <p>
+              After the desktop structure was in place, I adapted the page for mobile. The filter sidebar became
+              compact filter controls, the car cards stacked into a single column, and the sort interaction remained
+              reachable without taking over the screen.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>Testing &amp; Outcomes</h2>
+          <p class="section-note">How the design was evaluated and improved.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Responsive Testing</h3>
+            <p>
+              I checked the page at desktop and mobile widths to make sure the filter controls, sort dropdown, result
+              cards, and call-to-action buttons stayed readable and usable.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Peer Feedback</h3>
+            <p>
+              Feedback pushed the page toward clearer hierarchy: stronger card structure, more obvious sort/filter
+              controls, and a mobile layout that did not depend on the desktop sidebar.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Outcome</h3>
+            <p>
+              The final page gives users a cleaner vehicle browsing experience with filters, sorting, car detail
+              links, dark mode styling, loading feedback, and an empty-results state.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>Final Product</h2>
+          <p class="section-note">The finished search results experience.</p>
+        </div>
+        <div class="project-preview card">
+          <div>
+            <img class="project-logo" src="images/drivenow-logo.png" alt="DriveNow logo" />
+            <h3>Implemented Search Results Page</h3>
+            <p>
+              The implemented page presents cars in a responsive card grid with make/model filtering, price and year
+              sorting, loading feedback, dark mode support, and links into the car details flow.
+            </p>
+          </div>
+          <img class="project-car" src="images/tesla-model-3.png" alt="Tesla Model 3 rental listing asset" />
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>Tools &amp; Skills</h2>
+          <p class="section-note">Technologies and skills used on the search results page.</p>
+        </div>
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">Responsive Design</span>
+          <span class="skill">Mobile Layouts</span>
+          <span class="skill">Desktop Layouts</span>
+          <span class="skill">Filtering UI</span>
+          <span class="skill">Sorting UI</span>
+          <span class="skill">Usability</span>
+          <span class="skill">Team Capstone</span>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>Reflection</h2>
+          <p class="section-note">Takeaways from building a real user-facing page.</p>
+        </div>
+        <article class="card">
+          <p>
+            This project strengthened my ability to translate a usability goal into a working interface. I had to
+            think through how a user scans vehicle cards, how filters and sorting should behave on different screen
+            sizes, and how small interface states such as loading and empty results affect the overall experience.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 Larry Whitworth. Network Analyst Portfolio.</p>
+    </footer>
+  </div>
+</body>
+</html>
